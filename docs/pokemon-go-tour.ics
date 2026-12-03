@@ -16,9 +16,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pogo-perth-calendar
-DTSTAMP:20261202T115036Z
-DTSTART;TZID=Australia/Perth:20270218T160000
-DTEND;TZID=Australia/Perth:20270221T155959
+DTSTAMP:20261203T155458Z
+DTSTART;TZID=Australia/Perth:20270219T010000
+DTEND;TZID=Australia/Perth:20270221T090000
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Pokémon GO Tour\n\nSource: Leek Duck via ScrapedDuck\nhttp
  s://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
@@ -27,10 +27,25 @@ CATEGORIES:GO Tour
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pogo-perth-calend
+ ar
+DTSTAMP:20261203T155458Z
+DTSTART;TZID=Australia/Perth:20270219T090000
+DTEND;TZID=Australia/Perth:20270221T110000
+SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
+DESCRIPTION:Pokémon GO Tour\n\nSource: Leek Duck via ScrapedDuck\nhttp
+ s://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2
+ 027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaoh
+ siung-2027/
+CATEGORIES:GO Tour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pogo-perth-calendar
-DTSTAMP:20261202T115036Z
-DTSTART;TZID=Australia/Perth:20270219T080000
-DTEND;TZID=Australia/Perth:20270222T075959
+DTSTAMP:20261203T155458Z
+DTSTART;TZID=Australia/Perth:20270219T170000
+DTEND;TZID=Australia/Perth:20270222T010000
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Pokémon GO Tour\n\nSource: Leek Duck via ScrapedDuck\nhttp
  s://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
@@ -40,10 +55,25 @@ CATEGORIES:GO Tour
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pogo-perth-cale
+ ndar
+DTSTAMP:20261203T155458Z
+DTSTART;TZID=Australia/Perth:20270220T020000
+DTEND;TZID=Australia/Perth:20270222T040000
+SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
+DESCRIPTION:Pokémon GO Tour\n\nSource: Leek Duck via ScrapedDuck\nhttp
+ s://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles
+ -2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-
+ angeles-2027/
+CATEGORIES:GO Tour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pogo-perth-calendar
-DTSTAMP:20261202T115036Z
-DTSTART;TZID=Australia/Perth:20270227T000000
-DTEND;TZID=Australia/Perth:20270228T235959
+DTSTAMP:20261203T155458Z
+DTSTART;TZID=Australia/Perth:20270227T100000
+DTEND;TZID=Australia/Perth:20270228T180000
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
 DESCRIPTION:Pokémon GO Tour\n\nSource: Leek Duck via ScrapedDuck\nhttp
  s://leekduck.com/events/pokemon-go-tour-alola-global-2027/
