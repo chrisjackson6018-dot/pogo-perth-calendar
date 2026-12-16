@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:raidhour20261216@pogo-perth-calendar
-DTSTAMP:20261215T105147Z
+DTSTAMP:20261216T063731Z
 DTSTART;TZID=Australia/Perth:20261216T180000
 DTEND;TZID=Australia/Perth:20261216T190000
 SUMMARY:Ho-Oh Raid Hour
@@ -28,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223@pogo-perth-calendar
-DTSTAMP:20261215T105147Z
+DTSTAMP:20261216T063731Z
 DTSTART;TZID=Australia/Perth:20261223T180000
 DTEND;TZID=Australia/Perth:20261223T190000
 SUMMARY:Lugia Raid Hour
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230@pogo-perth-calendar
-DTSTAMP:20261215T105147Z
+DTSTAMP:20261216T063731Z
 DTSTART;TZID=Australia/Perth:20261230T180000
 DTEND;TZID=Australia/Perth:20261230T190000
 SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
@@ -48,6 +48,54 @@ SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
 DESCRIPTION:Raid Hour\n\nSource: Leek Duck via ScrapedDuck\nhttps://le
  ekduck.com/events/raidhour20261230/
 URL:https://leekduck.com/events/raidhour20261230/
+CATEGORIES:Raid Hour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270106@pogo-perth-calendar
+DTSTAMP:20261216T063731Z
+DTSTART;TZID=Australia/Perth:20270106T180000
+DTEND;TZID=Australia/Perth:20270106T190000
+SUMMARY:Mega Latios Raid Hour
+DESCRIPTION:Raid Hour\n\nSource: Leek Duck via ScrapedDuck\nhttps://le
+ ekduck.com/events/raidhour20270106/
+URL:https://leekduck.com/events/raidhour20270106/
+CATEGORIES:Raid Hour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270113@pogo-perth-calendar
+DTSTAMP:20261216T063731Z
+DTSTART;TZID=Australia/Perth:20270113T180000
+DTEND;TZID=Australia/Perth:20270113T190000
+SUMMARY:Mega Latias Raid Hour
+DESCRIPTION:Raid Hour\n\nSource: Leek Duck via ScrapedDuck\nhttps://le
+ ekduck.com/events/raidhour20270113/
+URL:https://leekduck.com/events/raidhour20270113/
+CATEGORIES:Raid Hour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270120@pogo-perth-calendar
+DTSTAMP:20261216T063731Z
+DTSTART;TZID=Australia/Perth:20270120T180000
+DTEND;TZID=Australia/Perth:20270120T190000
+SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
+DESCRIPTION:Raid Hour\n\nSource: Leek Duck via ScrapedDuck\nhttps://le
+ ekduck.com/events/raidhour20270120/
+URL:https://leekduck.com/events/raidhour20270120/
+CATEGORIES:Raid Hour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270127@pogo-perth-calendar
+DTSTAMP:20261216T063731Z
+DTSTART;TZID=Australia/Perth:20270127T180000
+DTEND;TZID=Australia/Perth:20270127T190000
+SUMMARY:Reshiram Raid Hour
+DESCRIPTION:Raid Hour\n\nSource: Leek Duck via ScrapedDuck\nhttps://le
+ ekduck.com/events/raidhour20270127/
+URL:https://leekduck.com/events/raidhour20270127/
 CATEGORIES:Raid Hour
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T10:51:47.618Z",
+  "generatedAt": "2026-12-16T06:37:31.933Z",
   "timezone": "Australia/Perth",
   "source": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json",
-  "totalEvents": 31,
+  "totalEvents": 43,
   "counts": {
     "community-day": 3,
-    "event": 8,
+    "event": 9,
     "pokemon-go-fest": 0,
     "pokemon-go-tour": 5,
     "raid-day": 4,
-    "raid-hour": 3,
+    "raid-hour": 7,
     "raid-weekend": 0,
     "elite-raids": 0,
     "research": 1,
-    "max-mondays": 3,
+    "max-mondays": 6,
     "max-battles": 1,
-    "pokemon-spotlight-hour": 3
+    "pokemon-spotlight-hour": 7
   }
 }
