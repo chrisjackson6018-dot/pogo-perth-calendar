@@ -15,8 +15,21 @@ TZNAME:AWST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:gigantamax-inteleon-max-battle-day-makeup@pogo-perth-calendar
+DTSTAMP:20261218T064209Z
+DTSTART;TZID=Australia/Perth:20270117T140000
+DTEND;TZID=Australia/Perth:20270117T170000
+SUMMARY:[Makeup] Gigantamax Inteleon Max Battle Day
+DESCRIPTION:Max Battles\n\nSource: Leek Duck via ScrapedDuck\nhttps://
+ leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
+URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-mak
+ eup/
+CATEGORIES:Max Battles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:max-battle-day-january-2027@pogo-perth-calendar
-DTSTAMP:20261217T182854Z
+DTSTAMP:20261218T064209Z
 DTSTART;TZID=Australia/Perth:20270123T140000
 DTEND;TZID=Australia/Perth:20270123T170000
 SUMMARY:Max Battle Day
