@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T07:36:33.314Z",
+  "generatedAt": "2026-12-22T19:56:08.574Z",
   "timezone": "Australia/Perth",
   "source": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json",
-  "totalEvents": 40,
+  "totalEvents": 39,
   "counts": {
     "community-day": 3,
     "event": 8,
@@ -13,7 +13,7 @@
     "raid-weekend": 0,
     "elite-raids": 0,
     "research": 1,
-    "max-mondays": 6,
+    "max-mondays": 5,
     "max-battles": 2,
     "pokemon-spotlight-hour": 6
   }
