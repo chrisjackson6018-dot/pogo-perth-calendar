@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup@pogo-perth-calendar
-DTSTAMP:20261221T214218Z
+DTSTAMP:20261222T073633Z
 DTSTART;TZID=Australia/Perth:20270117T140000
 DTEND;TZID=Australia/Perth:20270117T170000
 SUMMARY:[Makeup] Gigantamax Inteleon Max Battle Day
@@ -28,14 +28,15 @@ CATEGORIES:Max Battles
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:max-battle-day-january-2027@pogo-perth-calendar
-DTSTAMP:20261221T214218Z
+UID:gigantamax-toxtricity-max-battle-day-2027@pogo-perth-calendar
+DTSTAMP:20261222T073633Z
 DTSTART;TZID=Australia/Perth:20270123T140000
 DTEND;TZID=Australia/Perth:20270123T170000
-SUMMARY:Max Battle Day
+SUMMARY:Gigantamax Toxtricity Max Battle Day
 DESCRIPTION:Max Battles\n\nSource: Leek Duck via ScrapedDuck\nhttps://
- leekduck.com/events/max-battle-day-january-2027/
-URL:https://leekduck.com/events/max-battle-day-january-2027/
+ leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/
+URL:https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2
+ 027/
 CATEGORIES:Max Battles
 TRANSP:TRANSPARENT
 END:VEVENT
